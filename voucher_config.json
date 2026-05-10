@@ -1,0 +1,10 @@
+{
+  "debit": {
+    "account_code": "5401",
+    "account_name": "生产成本"
+  },
+  "credit": {
+    "account_code": "1403",
+    "account_name": "原材料"
+  }
+}
